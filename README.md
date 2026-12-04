@@ -5,7 +5,8 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · jeffmuiruri254</sub></p>
 <h1>jeffmuiruri254</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>penetration tester 
+ I test system and application's</h2>
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
